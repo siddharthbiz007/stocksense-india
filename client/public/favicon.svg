@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="8" fill="#0A0F1E"/>
+  <!-- Candlestick body -->
+  <rect x="13" y="10" width="6" height="12" rx="1" fill="#22C55E"/>
+  <!-- Wick top -->
+  <line x1="16" y1="6" x2="16" y2="10" stroke="#22C55E" stroke-width="2"/>
+  <!-- Wick bottom -->
+  <line x1="16" y1="22" x2="16" y2="26" stroke="#22C55E" stroke-width="2"/>
+  <!-- Neural node dot -->
+  <circle cx="25" cy="8" r="3" fill="#F59E0B"/>
+  <!-- Connection lines -->
+  <line x1="19" y1="11" x2="22" y2="9" stroke="#F59E0B" stroke-width="1.5" opacity="0.7"/>
+</svg>
